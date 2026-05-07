@@ -31,7 +31,7 @@ function initMobileMenu() {
   const mobileMenu = document.getElementById('mobile-menu');
   const closeBtn   = document.getElementById('mobile-close');
   if (!hamburger) return;
-  hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
   closeBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
   mobileMenu.querySelectorAll('a').forEach(a =>
     a.addEventListener('click', () => mobileMenu.classList.remove('open'))
